@@ -1,1 +1,2 @@
 * OSX 10.10 users cannot authenticate to certain websites using old only SHA-1 capable id-cards, problem related to some webserver TLS which uses SHA-256 to authenticate but some old ID-cards cannot use SHA-256, only SHA-1 (IB-3830) . Issue is registered with apple developer.apple.com 620056575 , bugreport.apple.com 20135683
+* OSX 10.10 users cannot use Gemalto CT710 reader due issues with driver, see also https://github.com/martinpaljak/osx-ccid-installer/issues/1 (IB-3872) 
