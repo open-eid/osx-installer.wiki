@@ -15,3 +15,7 @@ Software support for OS X comes in two major parts:
 * Drivers, plugins and extensions to the platform and browsers, that are distributed as a separate installer.
 
 To get support from the helpline, you need to be using software from the App Store and/or [official installer distribution point](https://installer.id.ee/?os=mac&lang=eng)
+
+## Developer QuickStart
+ * You need Xcode. Make sure you have the command line tools set up (xcode-select --install).
+ * CMake is required. Either from Homebrew or the stock version
