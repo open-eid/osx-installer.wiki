@@ -11,5 +11,7 @@ No intrusive actions are taken to obstruct installation or usage on older versio
 ## Components
 Software support for OS X comes in two major parts:
 
-* Applications (DigiDoc and ID-card utility), which are normally distributed via the standard App Store
-* Drivers, plugins and extensions to the platform and browsers, that are distributed as a separate installer
+* Applications (DigiDoc and ID-card utility), which are [normally distributed via the standard App Store](http://appstore.com/mac/ria)
+* Drivers, plugins and extensions to the platform and browsers, that are distributed as a separate installer.
+
+To get support from the helpline, you need to be using software from the App Store and/or [official installer distribution point](https://installer.id.ee/?os=mac&lang=eng)
