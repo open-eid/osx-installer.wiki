@@ -1,1 +1,15 @@
-Welcome to the osx-installer wiki!
+# eID software for OS X and macOS
+
+As a general rule, **three most recent versions of the platform are supported**. This currently means:
+
+* macOS Sierra (**10.12**)
+* OS X El Capitan (**10.11**)
+* OS X Yosemite (**10.10**)
+
+No intrusive actions are taken to obstruct installation or usage on older versions, unless it is backed by technical reasons. As the API-s and frameworks used to build the software change, continuous adjustments must be made and older versions become harder - if not impossible - to support. Right now the minimal API compatibility is **OSX 10.9**
+
+## Components
+Software support for OS X comes in two major parts:
+
+* Applications (DigiDoc and ID-card utility), which are normally distributed via the standard App Store
+* Drivers, plugins and extensions to the platform and browsers, that are distributed as a separate installer
