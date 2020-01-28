@@ -7,7 +7,7 @@ As a general rule, **three most recent versions of the platform are supported**.
 * macOS High Sierra (**10.13**)
 * OS X El Capitan (**10.11**)
 
-No intrusive actions are taken to obstruct installation or usage on older versions, unless it is backed by technical reasons. As the API-s and frameworks used to build the software change, continuous adjustments must be made and older versions become harder - if not impossible - to support. Right now the minimal API compatibility is **OSX 10.9**
+No intrusive actions are taken to obstruct installation or usage on older versions, unless it is backed by technical reasons. As the API-s and frameworks used to build the software change, continuous adjustments must be made and older versions become harder - if not impossible - to support. Right now the minimal API compatibility is **OSX 10.11**
 
 ## Components
 Software support for OS X comes in two major parts:
