@@ -14,7 +14,7 @@ Software support for macOS comes in two major parts:
 * Applications (DigiDoc4 Client and TeRa), which are [normally distributed via the standard App Store](http://appstore.com/mac/ria)
 * Drivers, plugins and extensions to the platform and browsers, that are distributed as a separate installer.
 
-To get support from the helpline, you need to be using software from the App Store and/or [official installer distribution point](https://installer.id.ee/?os=mac&lang=eng)
+To get support from the helpline, you need to be using software from the App Store and/or [official installer distribution point](https://www.id.ee/en/article/install-id-software/)
 
 ## Developer QuickStart
  * You need Xcode. Make sure you have the command line tools set up (xcode-select --install).
