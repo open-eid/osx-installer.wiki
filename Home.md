@@ -2,6 +2,7 @@
 
 As a general rule, **three most recent versions of the platform are supported**. This currently means:
 
+* macOS Ventura (**13**)
 * macOS Monterey (**12**)
 * macOS Big Sur (**11**)
 * macOS Catalina (**10.15**)
