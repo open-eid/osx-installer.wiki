@@ -2,16 +2,17 @@
 
 As a general rule, **three most recent versions of the platform are supported**. This currently means:
 
+* macOS Sequoia (**15**)
 * macOS Sonoma (**14**)
 * macOS Ventura (**13**)
 * macOS Monterey (**12**)
 
-No intrusive actions are taken to obstruct installation or usage on older versions, unless it is backed by technical reasons. As the API-s and frameworks used to build the software change, continuous adjustments must be made and older versions become harder - if not impossible - to support. Right now the minimal API compatibility is **macOS 11**
+No intrusive actions are taken to obstruct installation or usage on older versions, unless it is backed by technical reasons. As the API-s and frameworks used to build the software change, continuous adjustments must be made and older versions become harder - if not impossible - to support. Right now the minimal API compatibility is **macOS 12**
 
 ## Components
 Software support for macOS comes in two major parts:
 
-* Application DigiDoc4 Client, which is [normally distributed via the standard App Store](http://appstore.com/mac/ria)
+* Application DigiDoc4 and Web eID, which is [normally distributed via the standard App Store](http://appstore.com/mac/ria)
 * Drivers, plugins and extensions to the platform and browsers, that are distributed as a separate installer.
 
 To get support from the helpline, you need to be using software from the App Store and/or [official installer distribution point](https://www.id.ee/en/article/install-id-software/)
