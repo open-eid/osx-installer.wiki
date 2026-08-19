@@ -6,7 +6,7 @@ As a general rule, **three most recent versions of the platform are supported**.
 * macOS Sequoia (**15**)
 * macOS Sonoma (**14**)
 
-No intrusive actions are taken to obstruct installation or usage on older versions, unless it is backed by technical reasons. As the API-s and frameworks used to build the software change, continuous adjustments must be made and older versions become harder - if not impossible - to support. Right now the minimal API compatibility is **macOS 13**
+No intrusive actions are taken to obstruct installation or usage on older versions, unless it is backed by technical reasons. As the API-s and frameworks used to build the software change, continuous adjustments must be made and older versions become harder - if not impossible - to support. Right now the minimal API compatibility is **macOS 14**
 
 ## Components
 Software support for macOS comes in two major parts:
